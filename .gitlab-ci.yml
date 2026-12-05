@@ -13,7 +13,7 @@ stages:
 .publish_container_image: &publish_container_image
   <<: *runners
   image:
-    name: gcr.io/kaniko-project/executor:debug
+    name: ghcr.io/osscontainertools/kaniko:debug
     entrypoint: [""]
   script:
     - REGISTRY_AUTH=$(echo -n ${REGISTRY_USER}:${REGISTRY_PASSWORD} | base64)
